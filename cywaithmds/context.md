@@ -10,6 +10,17 @@ LLM conversations that work on it. The live value and the shop-window display ar
 built and live as a preview, version 0.2, made for the operator's entry to the
 Blaze 2026 hackathon, which he withdrew on 2026-11-22 (Headline state).
 
+THE FAMILY. Since porth's poS240 (2026-11-30 to 2026-12-01) jevons is one of three
+repos, split out of what it held: cdpd (chain-derived price data), which derives
+prices from UTXO chains' own transactions - the chain-native BCH/USD research of
+jevS030 and jevS040 went there - and coinrealcap, a planned market-cap site built on
+cdpd's prices. Both are private, so they are named here in words, without links;
+the family's one description is cdpd's context.md (po_lc_48_2_poS240's C0c). The
+Jevons' version 1 is to take cdpd's chain-derived estimate in place of its BCH/USD
+stand-in, by cdpd's OUTPUT, never its code - no submodule, no duplicate
+(po_lc_48_2_poS240's E2 a) - and until cdpd publishes prices jevons keeps its own
+reading. What a jevons session may want from cdpd: What lives where, HELD IN cdpd.
+
 This file is the repo's DURABLE STATE: what is true about jevons now, kept true and
 pruned at every fold, never a diary. A PRIVATE SUPPLEMENT exists beside it,
 cywaithmds/priv_ctxt_sup.md, git-ignored and never pushed (coordlocal.md, THE
@@ -223,6 +234,47 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
                                edited here, delivered by dadbac) -
                                mapped in the private supplement, THE
                                HARVEST.
+    ~/zsa/jevons/.xju_research/
+                               ON THE TABLET, outside the repo, in a
+                               dot-folder twndishr --fresh keeps, and
+                               covered by no backup: the XJU's
+                               research. In its cywaithmds/, the drift
+                               study (survey_drift_brief.md and
+                               survey_drift_findings.md) and the
+                               cross-chain parity study for 0.3
+                               (survey_parity_brief.md and
+                               survey_parity_findings.md), beside
+                               formula_synthesis.md, a private
+                               synthesis of the formula's decisions;
+                               their data, _sc_drift_data/ and
+                               _sc_parity_data/;
+                               service/jevons_v1.py, version 0.1,
+                               built and never published; and
+                               transcript_jev_lc_4_1/ and
+                               session-export-1795607073818.zip, the
+                               research lc's transcript and export.
+                               Its CNPD studies, operations files and
+                               links into the E: drive went to cdpd at
+                               porth's poS240.
+    ~/zsa/jevons/.lc_40-lc_41/ ON THE TABLET, the one-off bridge folder
+                               of jevS040's draft brief, board and
+                               wording drafts (Parked, THE UNBUILT
+                               WORK OF jevS040).
+    HELD IN cdpd               What a jevons session may want from
+                               cdpd (the operator, 2026-12-01), asked
+                               for in the other-repo form, **cdpd**
+                               `<path>`, or read in place on the
+                               tablet: cdpd's cywaithmds/context.md,
+                               the family's description and the state
+                               of the chain-native estimate meant for
+                               v1; the studies' briefs and findings,
+                               in ~/zsa/cdpd/.cdpd_data/
+                               from_xju_research/cywaithmds/
+                               (survey_cnpd_findings.md the verdict
+                               on the BCH history); and the sealed
+                               reference prices, Bitstamp's daily
+                               BCH/USD among them, in
+                               ~/zsa/cdpd/.cdpd_data/from_e/sealed/.
 
 ## Headline state
 
@@ -419,7 +471,9 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   Rounds so far: jevS010, the first lc's, a documentation round; jevO020, an
   operations round folded dossier-only; jevS030, a dev round that built both Blaze
   deliverables; jevS040, which ran no saer, its lc forked into two branches, folded
-  dossier-only from both (History). Next: the round that takes jevS040's draft brief
+  dossier-only from both (History). porth's poS240 then split the chain-native
+  research out to cdpd (THE FAMILY, above), leaving this repo's tracked files as they
+  were. Next: the round that takes jevS040's draft brief
   (Parked, THE UNBUILT WORK OF jevS040).
 
 ## Parked
@@ -436,7 +490,7 @@ slice; the parked sweep finds it (coordlocal.md).*
   same fall, and the operator chose the EMA. Its cause was studied at jevS040 by
   jev_sc_4_1_drift (survey_drift_findings.md, section 0 its answer, section 9 its
   follow-ups: a margin split, and a halving-adjusted unit for illustration only; on
-  the tablet, THE CHAIN-NATIVE BCH/USD ESTIMATE says where), and the operator will
+  the tablet, What lives where says where), and the operator will
   explain the cause on the public pages, in wording to be agreed
   (jev_lc_4_1_jevS040's AP1 a, 2026-11-25, superseding its H6 b, silence; the
   operator: "The further research has helped get close to what the reason is for
@@ -465,54 +519,23 @@ slice; the parked sweep finds it (coordlocal.md).*
 - THE CHAIN-NATIVE BCH/USD ESTIMATE, v1's candidate to replace BCH/USD, researched in
   parallel and against no deadline (the operator, 2026-11-20: "Now, this might mean
   missing the deadline but the potential prize if this *could* be introduced from
-  Day 1 might be worth it."; jev_lc_3_1_jevS030's W2 a). Its method takes a
-  descriptor, not a name (the operator, 2026-11-21: "it feels wrong to claim one
-  seeing as this is merely a refinement of the UTXOracle idea. Chain-native price
-  derivation (CNPD) I think gives us a descriptor and acronym (not ticker)."). The
-  studies, each freezing its blind estimates by sha256 before the references were
-  opened: jev_sc_3_1_utxoracle found the round-dollar signal in transaction outputs
-  real - about 2 per cent scatter with the multiple known - but the multiple wrong
-  on 23 of 24 days; jev_sc_3_1_bchtemplate built a BCH estimator - blind test A 17 of
-  24 days with the prior, test B 27 of 60, the cause its own slip-recovery rule, and
-  51 of 60 after the reveal with a three-day recovery; jev_sc_3_1_bchchain reported
-  (survey_bchchain_findings.md). One outside price at the start is acceptable for
-  the Jevons (the first study's findings). At jevS040: jev_sc_4_1_cnpd and
-  jev_sc_4_1_cnpd2 FAILED the BCH history, 2017-08-02 to 2026-11-19, on persistent
-  aliasing onto wrong round multiples, and found BTC's round-dollar signal first in
-  July 2014; UTXOracle, the approved route for 2017 on BTC, came within 10 per cent
-  on 0 of 6 training days; jev_sc_4_1_btcadapt's frozen v2 passed three further
-  windows and FAILED 2017-08-01 to 2018-07-31, aliasing to one tenth from 2017-12-08,
-  its last spell 196 days (survey_cnpd_findings.md, survey_btcadapt_findings.md).
-  The next study's question is a coarse, alias-catching anchor
-  (survey_cnpd_findings.md, section 8). The CNPD study's K stays fixed at 0.2 until
-  chain-derived prices enter a version (jev_lc_4_1_jevS040's nA5 a, the operator: "As
-  a long term-thing, the fewer riders the better"). Wanted: an accessible write-up of
-  the reasoning and methodology by which the CNPD formula in use was reached; why
-  Kallisti's prices were used or dropped need not be published (the operator,
-  2026-11-21). OPEN, for v1's design: a CURRENCY CONTINGENCY, a v1 requirement
-  (jev_lc_4_1_jevS040's AE1 a, 2026-11-22: the currency as a parameter, a failure
-  test, a switch with no jump, a last resort), with the operator's questions -
-  candidates checked and the most dominant taken; none emerging; XJU itself becoming
-  dominant on the chain, and a feedback loop; currencies ranked by their use as
-  rounded prices. OPEN, a direction: the work served on a website of its own, the
-  whole of BTC's run having "a potentially much wider audience than BCH's", as
-  "evidence of the separation of UoA from MoE" (the operator, 2026-11-23). DATA:
-  the CNPD study's BCH chain from the operator's own BCHN node, not the tablet
-  (jev_lc_4_1_jevS040's nA7; ops_nodes_facts.md); the whole Bitcoin chain, heights 0
-  to 977381, downloaded by jev_sc_4_1_btcfetch, which continues
-  (jev_lc_4_1_jevS040's AL3 a; ops_btcfetch_report.md); the M1, prepared by
-  jev_sc_4_1_m1setup, closed (ops_m1_facts.md, ops_m1_agent_howto.md). WHERE IT IS,
-  never in the repo and covered by no backup (the operator, 2026-11-25, recorded by
-  porth's po_sc_47_1_backups): the briefs, findings and handover files named here in
-  ~/zsa/jevons/.xju_research/cywaithmds/ on the tablet, beside a private synthesis of
-  the formula's decisions, formula_synthesis.md; the bulk data on an external drive,
-  now plugged into the M1, the archive _sc_utxoracle_data.tgz among it (5,945,663,551
-  bytes, 42,525 files by a full read, 2026-11-24), linked from
-  ~/zsa/jevons/.xju_research/_sc_cnpd_data and _sc_btcadapt_data. The drive is not
-  their permanent home: a drive for the Samsung, once the research on the data in
-  hand is exhausted (the operator, 2026-11-22; jev_lc_4_1_jevS040's AG1). Whether the
-  briefs and findings still move to priv_additional_files/, as jevS030's fold
-  recorded, is not ruled.
+  Day 1 might be worth it."; jev_lc_3_1_jevS030's W2 a). SINCE porth's poS240 THE
+  WORK IS cdpd's: its method, chain-native price derivation (CNPD), its studies'
+  verdicts, its data and machines and its next study are in cdpd's context.md, and
+  the Jevons is to use cdpd's OUTPUT, never its code (po_lc_48_2_poS240's E2 a), by a
+  mechanism the cdpd round that first publishes prices decides. At the split no
+  estimator holds: the BCH history, 2017-08-02 to 2026-11-19, FAILED on persistent
+  aliasing onto wrong round multiples (survey_cnpd_findings.md; HELD IN cdpd). One
+  outside price at the start is acceptable for the Jevons (the first study's
+  findings). The CNPD study's K stays fixed at 0.2 until chain-derived prices enter a
+  version (jev_lc_4_1_jevS040's nA5 a, the operator: "As a long term-thing, the fewer
+  riders the better"). The accessible write-up of the CNPD reasoning the operator
+  wants (2026-11-21) is cdpd's. OPEN, for v1's design: a CURRENCY CONTINGENCY, a v1
+  requirement (jev_lc_4_1_jevS040's AE1 a, 2026-11-22: the currency as a parameter, a
+  failure test, a switch with no jump, a last resort), with the operator's questions
+  - candidates checked and the most dominant taken; none emerging; XJU itself
+  becoming dominant on the chain, and a feedback loop; currencies ranked by their use
+  as rounded prices, which is the second half of cdpd's aim.
 - THE UNBUILT WORK OF jevS040, without a deadline (jev_lc_4_2_jevS040's T2 a), briefed
   and never taken to a saer. Its draft brief, with a section 0 for the next lc, and
   Board A, the left pane's mock, never judged, are on the tablet in the one-off
@@ -565,7 +588,8 @@ slice; the parked sweep finds it (coordlocal.md).*
 - AFTER BLAZE, if the operator wants them (jev_lc_4_2_jevS040's dossier): a proper
   logo, replacing the placeholder used on DoraHacks, xju_logo_placeholder.svg,
   tablet-only and probably lost to a folder clearing (the operator: "I can probably
-  find it"); and an X account. The write-up for GP of what the XO attempt taught is
+  find it") - FOUND at porth's poS240 in priv_additional_files/ on the laptop, 638
+  bytes; and an X account. The write-up for GP of what the XO attempt taught is
   his, outside this repo.
 - THE PRIVATE SUPPLEMENT, OWED, for the next party that holds it staged. From jevO020
   (jev_fc_2_jevO020, 2026-11-18): a pointer to the XO findings, where the notation's
@@ -573,9 +597,10 @@ slice; the parked sweep finds it (coordlocal.md).*
   files themselves reached priv_additional_files/ at jevO020's close (jevO020's draft
   brief, as jev_lc_3_1_jevS030's dossier records it). From jevS040, whose fc held no
   staged copy: the hourly trigger's server, cron line, token, log, the token's home
-  and its renewal date (jev_lc_4_2_jevS040's H3), and two private points from the
-  research branch, written out by jev_fc_4_jevS040 in
-  ~/zsa/jevons/.lc_40-lc_41/priv_ctxt_sup_owed_jevS040.md on the tablet.
+  and its renewal date (jev_lc_4_2_jevS040's H3), written out by jev_fc_4_jevS040 in
+  ~/zsa/jevons/.lc_40-lc_41/priv_ctxt_sup_owed_jevS040.md on the tablet. The same
+  file's two private points from the research branch went to cdpd's private
+  supplement at porth's poS240 (pos_48_2_poS240's F4 a) and are not owed here.
 - THE TALK LINK: README.md names the talk "Cash Unbound" unlinked. The link chosen for
   now is the day's full stream at the talk's timestamp,
   https://www.youtube.com/watch?v=YzkN2EnB_g4&t=4069s (jev_lc_4_2_jevS040's E9, the
@@ -587,6 +612,12 @@ slice; the parked sweep finds it (coordlocal.md).*
   community for now (the operator, jevs_3_1_jevS030's A9: "The obvious .com / .org
   .net ones are gone though it will need for general contractual use a .com one,
   .cash will do us for the BCH community for the time being.").
+- FOUND AT porth's poS240, unfixed: the laptop's remote-tracking ref origin/chain-data
+  stood at d4ea6d4 (2026-11-20, height 978163) while the branch on GitHub was at
+  c3ac3a0 (git ls-remote, 2026-11-30); priv_additional_files/
+  companion_booklet_context.md has CRLF line endings, 58 lines; and the external
+  drive this file's History names was on the tablet as E: from 2026-11-30, not on
+  the M1.
 
 ## History
 
@@ -798,3 +829,20 @@ slice; the parked sweep finds it (coordlocal.md).*
   C3, C7, C8, C11, E6, Y2); the research branch's not counted. Parked and History at
   this fold's opening (awk over "## " sections, context.md at sha256
   22a7f0eb...6162): 255 of 674 lines, Parked 105, History 150, 37.8 percent.
+- 2026-11-30 to 2026-12-01, porth's poS240, THE JEVONS SPLIT, an operation of
+  porth's - lc po_lc_48_2_poS240, after po_lc_48_1_poS240's planning, and saer
+  pos_48_2_poS240, who wrote every file it changed - with no fold of jevons' own.
+  Two repos were founded from jevons' files at bdb267f, each by one commit, not as
+  clones: cdpd, chain-derived price data, and coinrealcap (THE FAMILY, above). Every
+  item of jevons, of its tablet folders and of the external drive was classified to
+  ONE home by a two-pass CSV sort, 116 rows, every proposal agreed by the operator
+  (2026-12-01): jevons kept all 17 tracked files, its private files, the drift and
+  parity studies, formula_synthesis.md, version 0.1 and the research lc's records;
+  cdpd took the CNPD studies, the operations files on the M1, the Samsung and the
+  whole Bitcoin chain, and the data; coinrealcap took nothing. The operator's general
+  LLM archive among priv_additional_files/, temp_old_llm_jsons/, was removed by his
+  hand, held on Dropbox (po_lc_48_2_poS240's sE1 b). cdpd's share was copied into
+  ~/zsa/cdpd/.cdpd_data/ on the tablet and deleted from .xju_research/ by the
+  operator (its sE3 a). This file gained THE FAMILY, the tablet folders and HELD IN
+  cdpd in What lives where, and lost the CNPD detail to cdpd's. The placement is
+  recorded at porth's fold.
