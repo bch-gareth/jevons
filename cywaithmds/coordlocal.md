@@ -28,6 +28,9 @@ paths list.*
 *Amended at jevS040's fold by jev_fc_4_jevS040 (2026-11-25), from its two branches'
 dossiers: files outside the repo, and paths (CACTC).*
 
+*Amended at jevO050's fold by jev_fc_107_jevO050 (2026-12-14), from its lc's
+dossier: the gh account for a write to GitHub, and the paths list at the pause.*
+
 *A PUBLIC FILE. jevons is a public repository, so this file is written for a
 human reader as well as for the parties (porth's poS201 brief, decision 6). In
 plain words: the OPERATOR owns the repo and runs every command, commit and push;
@@ -175,7 +178,13 @@ this repo does not have, THIS FILE says what stands in for it.
   gh at each push. BOTH ARE LOAD-BEARING: without the second, a push falls back to
   the global helper, which offers another account's token. Leave both alone.
   Identity, remote and helpers are config, not tracked files, and no slice touches
-  them.
+  them. AND THE LAPTOP'S ACTIVE gh ACCOUNT IS NOT jevons' OWNER (measured at
+  jev_lc_107_1_jevO050's E3 and F6, 2026-12-14): gh auth status showed thoughtfan
+  active and bch-gareth logged in but inactive, both with the scopes gist, read:org,
+  repo and workflow, and gh workflow disable, run from jevons' root, returned "HTTP
+  403: Must have admin rights to Repository."; read-only gh calls work, the repo
+  being public. So a gh write or admin call on jevons runs after gh auth switch -u
+  bch-gareth, or is done in the browser as bch-gareth.
 - TASKS, SLICES AND TAGS. NAMING follows coordinator.md's one convention (its NAMING
   section): jevons' PREFIX is jev, and it has NO DEVIATION - S (a slice, with a
   saer) and O (an operator or planning conversation, with none) share one sequence,
@@ -233,11 +242,13 @@ blaze2026/buidl_description.md
 references/                 bca's article, kept with his and the editor's agreement
 service/jevons.py           the compute, preview 0.2; its docstring states the formula
 service/bchusd_daily.csv    Kallisti's daily BCH/USD history, pinned
-site/index.html             the public page, https://xju.cash
-site/display.html           the shop-window display page
+site/index.html             the public page, https://xju.cash (paused: GitHub Pages
+                            unpublished 2026-12-14)
+site/display.html           the shop-window display page (paused with it)
 site/prices.txt             the shop's prices, set in XJU (the operator's)
 .github/workflows/jevons_hourly.yml
                             the hourly Action: self-check, update, deploy to Pages
+                            (disabled on GitHub 2026-12-14, kept for the resume)
 (branch chain-data)         the Action's stored inputs, on GitHub, never on main
 priv_additional_files/      private material (git-ignored, never pushed; read only once
                             staged, by twndish or by hand): the conversation archive

@@ -2,6 +2,8 @@
 
 The **Jevons** (ticker **XJU**) is a proposed unit of account: a unit created primarily as one any two parties to a contract can choose as their denominated unit, when the units otherwise available suit them poorly. The word is the same in the singular and the plural, like the siemens. It honours the economist W. S. Jevons, who in 1875 counted money's role as a standard of deferred payment - the role this unit is meant for. The author came to the same distinction before finding it in Jevons: where Jevons made it a fourth function of money, the author divides the unit of account in two.
 
+**Paused, 14 December 2026.** The hourly computation and the site at xju.cash are switched off until the chain-derived BCH/USD price that version 1 needs is reliable; that work goes on separately, and the Jevons resumes once it is. What follows describes version 0.2 as it was left when paused: it was used only as part of the development, never launched, and is public only to the extent that this repository is.
+
 ## Why a unit primarily for contracts
 
 Money has been pulled into being four things at once - a medium of exchange, a transitory unit of account, a store of value and a standard of deferred payment - largely because it was physical. A digital currency removes that pull, so the four can come apart, and a unit can serve as a contractual unit of account alone.
@@ -54,11 +56,11 @@ The chain data comes from a public Fulcrum server. The computation is one Python
 
 ## State
 
-Both deliverables are built: the live value, with its JSON and the hourly computation behind it, and the shop-window display. This repository was founded on 11 November 2026 for Blaze 2026.
+Both deliverables were built: the live value, with its JSON and the hourly computation behind it, which ran from 20 November to 14 December 2026, and the shop-window display, which was not put on show. Both are paused (see the top of this page). This repository was founded on 11 November 2026 for Blaze 2026.
 
 ## References and credits
 
-- **"Cash Unbound"**, the talk, given at Cash 3.0 in 2026, and [its written companion](cash_unbound/booklet.md).
+- **"Cash Unbound"**, the talk, given at Cash 3.0 in 2026 - [the recording, in the day's stream](https://www.youtube.com/watch?v=YzkN2EnB_g4&t=4451s) - and [its written companion](cash_unbound/booklet.md).
 - **W. S. Jevons**, *Money and the Mechanism of Exchange* (1875), for money as a standard of deferred payment.
 - **bitcoin cash autist** (bca), whose research the reverse oracle rests on: the Bitcoin Cash Research thread [Research: Block difficulty as a price oracle](https://bitcoincashresearch.org/t/research-block-difficulty-as-a-price-oracle); the article "The Hidden Economy Inside Every Block", in The Cash Column, the BLISS 2026 conference publication - [the article](references/bitcoincashautist_article2026_WhiteBG.pdf), kept in this repository with bca's and the publication's editor's agreement, and [the whole publication](http://bitcoincashpodcast.com/column2026.pdf); and the code, [aggi](https://gitlab.com/0353F40E/aggi).
 - **Kallisti**, the first to publish the number live, on the charts at cashnode.bch.ninja, and the source of the daily BCH/USD history used here.

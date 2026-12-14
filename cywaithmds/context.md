@@ -6,9 +6,11 @@ jevons is the home of the Jevons (ticker XJU), a proposed contractual unit of
 account whose value is derived from data integral to the Bitcoin Cash (BCH)
 blockchain. README.md is its public description. This repository is PUBLIC: every
 tracked file, this one included, is written for a human reader as well as for the
-LLM conversations that work on it. The live value and the shop-window display are
-built and live as a preview, version 0.2, made for the operator's entry to the
-Blaze 2026 hackathon, which he withdrew on 2026-11-22 (Headline state).
+LLM conversations that work on it. The live value and the shop-window display were
+built as a preview, version 0.2, made for the operator's entry to the Blaze 2026
+hackathon, which he withdrew on 2026-11-22; since 2026-12-14 jevons is PAUSED, its
+hourly computation and its site switched off until cdpd's chain-derived price is
+reliable - a pause, not a closure (Headline state, THE SERVICE).
 
 THE FAMILY. Since porth's poS240 (2026-11-30 to 2026-12-01) jevons is one of three
 repos, split out of what it held: cdpd (chain-derived price data), which derives
@@ -70,12 +72,13 @@ Parked holds decisions not yet taken, and reaches a saer through its brief; Hist
 is closed narrative, never a fact source.
 
 Founded 2026-11-11 by one empty commit; its founding files written at porth's
-poS201 and placed by the operator (History). Last fold: jevS040's, by
-jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
+poS201 and placed by the operator (History). Last fold: jevO050's, by
+jev_fc_107_jevO050 (2026-12-14), dossier-only.
 
 ## What lives where
 
-    README.md                  THE PUBLIC DESCRIPTION: what the Jevons
+    README.md                  THE PUBLIC DESCRIPTION: the pause
+                               notice of 2026-12-14, what the Jevons
                                is and why, the reverse oracle, the
                                Blaze 2026 deliverables, the versions,
                                the live value, the shop-window display
@@ -116,18 +119,23 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
                                formula's BCH/USD history, pinned
                                (jevs_3_1_jevS030's F1 a).
     .github/workflows/jevons_hourly.yml
-                               THE ACTION: hourly at minute 17, on a
+                               THE ACTION, DISABLED on GitHub since
+                               2026-12-14 and kept for the resume
+                               (Headline state, THE SERVICE). When
+                               enabled: hourly at minute 17, on a
                                push to main touching site/, service/
                                or itself, by hand, and by a dispatch
-                               from the operator's own server
-                               (Headline state, THE SERVICE). Runs the
-                               self-check, then update; commits the
-                               inputs to the chain-data branch; deploys
-                               site/ plus xju.json to GitHub Pages,
-                               whose source is set to GitHub Actions
-                               on GitHub, by hand.
-    site/index.html            THE PUBLIC PAGE, https://xju.cash: 1 XJU
-                               in BCH and in USD (drift from
+                               from the operator's own server, now
+                               stopped. Runs the self-check, then
+                               update; commits the inputs to the
+                               chain-data branch; deploys site/ plus
+                               xju.json to GitHub Pages, whose source
+                               was set to GitHub Actions on GitHub,
+                               by hand.
+    site/index.html            THE PUBLIC PAGE, served at
+                               https://xju.cash until GitHub Pages was
+                               unpublished on 2026-12-14: 1 XJU in BCH
+                               and in USD (drift from
                                calibration), the formula in full, the
                                reason for the dollar step, the
                                credits. Reads xju.json; self-contained.
@@ -336,11 +344,13 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   the entry was dropped before it (History).
 - THE DISPLAY, the operator's decision, reported by the side conversation
   jev_sc_1_1_display (2026-11-13) and standing from 2026-11-14
-  (jev_lc_1_1_jevS010): no window display was ordered against the Blaze deadline;
-  a 36-inch television on a floor stand faces the street from the shop window (the
-  operator, relayed by jev_lc_3_1_jevS030, 2026-11-20) - bright enough for the
-  window, which faces north and gets no direct sun. The permanent window display
-  is still to be chosen (Parked, THE DISPLAY). AS BUILT (jevS030):
+  (jev_lc_1_1_jevS010): no window display was ordered against the Blaze deadline.
+  SET ASIDE since 2026-12-14: built and working on a 36-inch television, it was
+  never put in the shop window, and the television is redundant for now - the
+  operator (jev_lc_107_1_jevO050, answering its E1): "I abandoned the idea to
+  publish in the window till we have the source and jevons matters sufficiently
+  resolved for me to confidently launch it." The permanent window display is still
+  to be chosen (Parked, THE DISPLAY). AS BUILT (jevS030):
   site/display.html, two panes, landscape. One pane holds the shop's
   prices, each SET IN XJU in site/prices.txt and shown also in BCH (plain decimal,
   eight places) and in GBP, with a callout over each of the three columns; the other
@@ -348,7 +358,7 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   browser reading General Protocols' oracle, then Kraken's BCH/USD midpoint, then the
   hourly JSON's reading; GBP = the XJU price x the unit's USD value / Kraken's GBP/USD
   midpoint, the hourly JSON's reading the fallback (site/display.html's script;
-  General Protocols publishes no BCH/GBP, measured 2026-11-20). It runs full-screen in
+  General Protocols publishes no BCH/GBP, measured 2026-11-20). It ran full-screen in
   the television's own browser (the operator, relayed, 2026-11-20). His pricing ruling
   of 2026-11-20, a BCH payer paying the lesser of the XJU price and the GBP price, is
   not built into the display, and the prices stand as they are: "Display does not
@@ -360,8 +370,9 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   The project is
   GEFN - good enough for now, a mode the operator chooses (porth's method.md
   section 4) - but a display he can repurpose is worth weighting.
-- THE FORMULA, PREVIEW VERSION 0.2, BUILT AND LIVE (jevS030; service/jevons.py's
-  docstring states it in full). VERSIONS (the operator, relayed by jev_lc_3_1_jevS030,
+- THE FORMULA, PREVIEW VERSION 0.2, BUILT, PAUSED SINCE 2026-12-14 (jevS030;
+  service/jevons.py's docstring states it in full). VERSIONS (the operator, relayed by
+  jev_lc_3_1_jevS030,
   2026-11-20): a PREVIEW series, 0.x, first published for Blaze and not frozen; v1 -
   FROZEN, PUBLIC AND VERSIONED, the operator's decision of 2026-08-07, superseding his
   July draft's "fixed for all time", so that a later version never alters v1's
@@ -403,8 +414,9 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   script window_check3.py over the stored inputs, 2026-11-20); the unit's USD value
   ran from 1.00 to 1.74 times its calibration value over the era and has fallen in
   each year since 2022. What stays open: Parked, THE FORMULA.
-- THE SERVICE, BUILT AND LIVE (jevS030). Chain data comes from a public Fulcrum
-  server, bch.imaginary.cash:50002, bch.loping.net:50002 the fallback
+- THE SERVICE, BUILT, PAUSED SINCE 2026-12-14 (jevS030; jevO050). Chain data comes
+  from a public Fulcrum server, bch.imaginary.cash:50002, bch.loping.net:50002 the
+  fallback
   (jev_lc_2_1_jevO020's N8 a; jevs_3_1_jevS030's A2 a). Every header must link to the
   one before and meet its own proof-of-work target, three checkpoint hashes must match
   (478559, 556767, 661648), and every coinbase must hash to its transaction id and
@@ -414,18 +426,31 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   (jevs_3_1_jevS030's A5 a). Each run drops and fetches again the last 10 stored
   blocks. A GitHub Action recomputes hourly and deploys a static site to GitHub Pages
   with a JSON file, xju.json, as its API (jev_lc_2_1_jevO020's N10 a); the inputs are
-  kept on a branch of their own, chain-data (jevs_3_1_jevS030's A4 a, E6 a). LIVE at
-  https://xju.cash, the apex, www redirecting to it, HTTPS on, DNS at Fasthosts with
-  GitHub's account-level domain verification kept (jevs_3_1_jevS030's B1 a; the
+  kept on a branch of their own, chain-data (jevs_3_1_jevS030's A4 a, E6 a). SERVED,
+  until the pause, at https://xju.cash, the apex, www redirecting to it, HTTPS on,
+  DNS at Fasthosts with GitHub's account-level domain verification kept
+  (jevs_3_1_jevS030's B1 a; the
   operator, relayed by jev_lc_3_1_jevS030, 2026-11-20). The first run on GitHub
   reached the chain's tip within about nine minutes of the push (the operator,
   relayed, 2026-11-20). GITHUB'S SCHEDULE DROPS RUNS: 3 scheduled runs in about 21
   hours to 2026-11-21T08:17Z, two of them about 30 minutes late, all green (gh run
-  list, the operator's errand, 2026-11-21). So since 2026-11-21 the Action is also
+  list, the operator's errand, 2026-11-21). So from 2026-11-21 the Action was also
   dispatched hourly from the operator's own server, GitHub's schedule kept as a
   backup (jev_lc_4_2_jevS040's G4 d, G10 b); the server's first scheduled dispatch,
-  2026-11-21T18:47Z, started a run that succeeded in 30 seconds. The server, the
-  token and its renewal are recorded in the private supplement.
+  2026-11-21T18:47Z, started a run that succeeded in 30 seconds. PAUSED ON
+  2026-12-14 (jev_lc_107_1_jevO050), nothing using the feed and the failure emails
+  coming at about 3 runs in 8 that day: the server's cron line removed and its token
+  header file deleted, its dispatch script and log kept; the workflow disabled on
+  GitHub (gh workflow list --all: "Jevons hourly disabled_manually"), its file kept;
+  GitHub Pages unpublished; the dispatch token deleted; the chain-data branch kept
+  (its B9). Of the last 8 runs, all dispatched, 5 succeeded and 3 failed; the latest
+  failure, run 49351998331, failed at the deploy on GitHub's lag (THE SERVICE'S LIVE
+  TRAPS, below) with its chain fetch working, so cdpd's querying of the chain, the
+  operator's guess, is not the cause measured; the other two failures' logs were not
+  read (gh, the operator's errand, 2026-12-14). After the unpublish xju.cash did not
+  resolve, over http or https (curl, the laptop, 2026-12-14), not investigated. The
+  server, as stopped, is recorded in the private supplement; what a restart owes is
+  Parked, THE RESUME.
 - THE SERVICE'S LIVE TRAPS (the saer's report, jevs_3_1_jevS030, 2026-11-20). The
   published value shifts by parts in 100,000 within a UTC day, each hourly run
   re-pricing the day's blocks at the latest reading until the day closes, by design;
@@ -456,8 +481,8 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   count as activity; and chain-data's growth over time, each hour committing a
   rewrite of the last blocks file, up to about 380 kB.
 - BUILT SO FAR: the live value and the shop-window display, as preview version 0.2
-  (above). Besides them and its founding files the repo holds the booklet's public
-  copy and bca's article (What lives where).
+  (above), both paused since 2026-12-14. Besides them and its founding files the
+  repo holds the booklet's public copy and bca's article (What lives where).
 - THE REPO. ~/projects/jevons on the laptop, branch main, remote
   github.com/bch-gareth/jevons, PUBLIC; founded by one empty commit, 8c649d1
   "cychwyn", 2026-11-11, by bch-gareth. Identity, remote and credential helpers are
@@ -473,14 +498,34 @@ jev_fc_4_jevS040 (2026-11-25), from the dossiers of its two branches.
   deliverables; jevS040, which ran no saer, its lc forked into two branches, folded
   dossier-only from both (History). porth's poS240 then split the chain-native
   research out to cdpd (THE FAMILY, above), leaving this repo's tracked files as they
-  were. Next: the round that takes jevS040's draft brief
-  (Parked, THE UNBUILT WORK OF jevS040).
+  were. jevO050, an operations round folded dossier-only, paused jevons on
+  2026-12-14 (THE SERVICE, above). Next: the resume, once cdpd's feed is reliable
+  (Parked, THE RESUME), then the round that takes jevS040's draft brief (Parked, THE
+  UNBUILT WORK OF jevS040).
 
 ## Parked
 
 *Decisions not yet taken. A DUE tag, (DUE: jevSnnn), marks an item for a named
 slice; the parked sweep finds it (coordlocal.md).*
 
+- THE RESUME, when cdpd's chain-derived feed is reliable (the operator, 2026-12-14:
+  "it's when, not if jevons resumes. This *is* going to happen."; jev_lc_107_1_jevO050).
+  OPEN, owned by the resume's lc: the steps the pause leaves owed, so they need not be
+  reconstructed. xju.cash's registration and DNS at Fasthosts checked first, the name
+  not resolving since the pause (Headline state, THE SERVICE); GitHub Pages
+  republished, with xju.cash and HTTPS set again on its settings if the unpublish
+  cleared them - PROVISIONAL, its falsifier the Pages settings page still showing
+  xju.cash when the resume opens it; the workflow enabled as bch-gareth
+  (coordlocal.md, THE REPO'S IDENTITY); a new fine-grained token, its header file and
+  the cron line on the server, whose dispatch script is kept (the private
+  supplement); README.md's paused notice and State text revised; and then the look at
+  what chain-derived material jevons still holds (the operator, its B8 b: "When
+  that's all settled and everything in its new more easily-accessible state and it's
+  time for us to get the feeds we need to do jevons stuff additionally to what sdpd
+  deliveres, *then* we'll take a look at whatever we might have left over from before
+  in terms of chain-derived data in jevons."; "sdpd" as typed, cdpd meant). Chain-data
+  tasks are cdpd's meanwhile (the same answer: "Chain data stuff has now been taken
+  over by cdpd so we can retire any tasks relating to that.").
 - THE FORMULA, WHAT STAYS OPEN (what is built: Headline state, THE FORMULA): v1
   itself, frozen, after the preview series; the chain-native estimate that is to
   replace BCH/USD in v1 (THE CHAIN-NATIVE BCH/USD ESTIMATE, below); the unit's fall in
@@ -537,7 +582,8 @@ slice; the parked sweep finds it (coordlocal.md).*
   becoming dominant on the chain, and a feedback loop; currencies ranked by their use
   as rounded prices, which is the second half of cdpd's aim.
 - THE UNBUILT WORK OF jevS040, without a deadline (jev_lc_4_2_jevS040's T2 a), briefed
-  and never taken to a saer. Its draft brief, with a section 0 for the next lc, and
+  and never taken to a saer, waiting on the resume (THE RESUME, above). Its draft
+  brief, with a section 0 for the next lc, and
   Board A, the left pane's mock, never judged, are on the tablet in the one-off
   bridge folder ~/zsa/jevons/.lc_40-lc_41/ (slice_jevS040_draft.md and
   board_jevS040.html; the board also at
@@ -549,15 +595,17 @@ slice; the parked sweep finds it (coordlocal.md).*
   ~/zsa/jevons/.xju_research/cywaithmds/survey_parity_findings.md, section 6; the
   candidate history, .xju_research/_sc_parity_data/cand_b2/bchusd_daily.csv on the
   tablet, at sha256 4ab16fb24de119bc9355ea016c58c276644f5ec387759adbc6eeb93e2fe7d5a4
-  (2026-11-21). What 0.4 adds is unanswered: the next lc asks in one line. (ii) THE
+  (2026-11-21). What 0.4 adds is unanswered: the resume's lc asks in one line, the
+  question left unasked during the pause (jev_lc_107_1_jevO050's A2). (ii) THE
   DISPLAY'S LEFT PANE (the operator, 2026-11-21: "we're going to do more with the left
   pane, to have some more arrows, maybe not all of them showing at once (maybe
   alternating slowly fade-in, fade-out every 5 seconds or something) and to have a
   scrolling banner below."), PROVISIONAL on Board A. (iii) Two QR codes on the
   display pane, for the booklet and the talk, as static files (jev_lc_4_2_jevS040's
-  N2). (iv) The talk link (THE TALK LINK, below). (v) document.compatMode on both
-  live pages, the check jevS030 left unreported (porth's method.md section 6,
-  addheaders' standing test).
+  N2). (iv) The talk link: built at jevO050 (History). (v) document.compatMode on
+  both pages, the check jevS030 left unreported (porth's method.md section 6,
+  addheaders' standing test), moot while the pages are unpublished and owed at the
+  resume.
 - THE PUBLIC WORDING, LEFT OPEN by the operator (2026-11-25: "The wording matter is
   being left open meaning I'm not responding to the Q questions relating to it.";
   jev_lc_4_2_jevS040's Q1 to Q9 closed unanswered). His draft and that lc's unruled
@@ -565,8 +613,10 @@ slice; the parked sweep finds it (coordlocal.md).*
   its part B the draft lines that claim more than 0.3 does, each with a proposed fix;
   every public claim is traced to the built version before approval. It covers
   README.md and site/index.html, each edited by hand since jevS030's batch, as is
-  site/prices.txt, so step zero reads all three live; and site/display.html's line
-  "Pay in Bitcoin Cash or in pounds.", which does not match the shop's payment in BCH
+  README.md and site/index.html, each edited by hand since jevS030's batch -
+  README.md changed again at jevO050, its pause notice, State and talk link
+  (History) - as is site/prices.txt, so step zero reads all three live; and
+  site/display.html's line
   only (the operator's ruling of 2026-11-20, standing: jev_lc_4_1_jevS040's AQ9 a,
   2026-11-25). Within them: README.md's reverse-oracle
   paragraph, which still says "relating to its hashes and difficulty", and its Blaze
@@ -580,44 +630,27 @@ slice; the parked sweep finds it (coordlocal.md).*
   whether an HDMI controller comes with it; projection film against P6 film, for
   what the operator wants - large-type prices or monitor-like output; and his
   original lead, about 1 m2 for about USD 900, never found again. Its findings are
-  a private file (What lives where). The operator's next steps (2026-11-15): put
-  out a request to borrow a large monitor for a few weeks, for the hackathon
-  display; and bottom out what he is buying for the longer-term display, so he can
-  tell the lender it is on order - so the permanent display's choice, though it
-  has no deadline, is wanted early.
+  a private file (What lives where). Set aside with the display itself until the
+  price source and the Jevons' open matters are settled (Headline state, THE
+  DISPLAY; jev_lc_107_1_jevO050); the operator's next steps of 2026-11-15 - a
+  borrowed monitor for the hackathon, the longer-term display bottomed out early -
+  lapsed with Blaze.
 - AFTER BLAZE, if the operator wants them (jev_lc_4_2_jevS040's dossier): a proper
   logo, replacing the placeholder used on DoraHacks, xju_logo_placeholder.svg,
   tablet-only and probably lost to a folder clearing (the operator: "I can probably
   find it") - FOUND at porth's poS240 in priv_additional_files/ on the laptop, 638
   bytes; and an X account. The write-up for GP of what the XO attempt taught is
   his, outside this repo.
-- THE PRIVATE SUPPLEMENT, OWED, for the next party that holds it staged. From jevO020
-  (jev_fc_2_jevO020, 2026-11-18): a pointer to the XO findings, where the notation's
-  specification stays, and the two survey files mapped as the formula's harvest; the
-  files themselves reached priv_additional_files/ at jevO020's close (jevO020's draft
-  brief, as jev_lc_3_1_jevS030's dossier records it). From jevS040, whose fc held no
-  staged copy: the hourly trigger's server, cron line, token, log, the token's home
-  and its renewal date (jev_lc_4_2_jevS040's H3), written out by jev_fc_4_jevS040 in
-  ~/zsa/jevons/.lc_40-lc_41/priv_ctxt_sup_owed_jevS040.md on the tablet. The same
-  file's two private points from the research branch went to cdpd's private
-  supplement at porth's poS240 (pos_48_2_poS240's F4 a) and are not owed here.
-- THE TALK LINK: README.md names the talk "Cash Unbound" unlinked. The link chosen for
-  now is the day's full stream at the talk's timestamp,
-  https://www.youtube.com/watch?v=YzkN2EnB_g4&t=4069s (jev_lc_4_2_jevS040's E9, the
-  operator: "We use the existing link to the day's talks for now with the
-  timestamp"), not yet built; he has asked Paytaca for the talk's own recording,
-  which replaces it when posted. A linked line drafted earlier waits in the private
-  supplement, THE BOOKLET, swapped in on his word (jevs_1_1_jevS010's A7 and B4 a).
+- THE TALK'S OWN RECORDING: README.md links the day's stream at the talk, t=4451s
+  (jevO050, History); the talk's own recording, asked of Paytaca, replaces it when
+  posted (jev_lc_4_2_jevS040's E9).
 - A .com DOMAIN, for general contractual use, beside xju.cash, which serves the BCH
   community for now (the operator, jevs_3_1_jevS030's A9: "The obvious .com / .org
   .net ones are gone though it will need for general contractual use a .com one,
   .cash will do us for the BCH community for the time being.").
-- FOUND AT porth's poS240, unfixed: the laptop's remote-tracking ref origin/chain-data
-  stood at d4ea6d4 (2026-11-20, height 978163) while the branch on GitHub was at
-  c3ac3a0 (git ls-remote, 2026-11-30); priv_additional_files/
-  companion_booklet_context.md has CRLF line endings, 58 lines; and the external
-  drive this file's History names was on the tablet as E: from 2026-11-30, not on
-  the M1.
+- FOUND AT porth's poS240, unfixed: priv_additional_files/
+  companion_booklet_context.md has CRLF line endings, 58 lines, left during the pause
+  (jev_lc_107_1_jevO050's B8 b and C4).
 
 ## History
 
@@ -846,3 +879,34 @@ slice; the parked sweep finds it (coordlocal.md).*
   operator (its sE3 a). This file gained THE FAMILY, the tablet folders and HELD IN
   cdpd in What lives where, and lost the CNPD detail to cdpd's. The placement is
   recorded at porth's fold.
+- 2026-12-14, jevO050, an OPERATIONS ROUND, no saer, folded dossier-only (labels in
+  this entry are jev_lc_107_1_jevO050's): its lc opened as jev_lc_107_1_jevS050 and
+  was retagged at its B1 a; folded by jev_fc_107_jevO050. The operator opened it to
+  switch off everything around the hourly update, jevons being on hold until cdpd's
+  chain-derived price is reliable ("it's when, not if jevons resumes"), with simple
+  Parked items as riders, replacing the lc's opening reading, jevS040's draft brief
+  (A1 c). Done, each measured (Headline state, THE SERVICE): the failure emails'
+  cause read off the latest failed run, GitHub's deploy lag, not cdpd's querying of
+  the chain (C1); the server's cron line and token header file removed, its script
+  and log kept (C2, E2); the workflow disabled and Pages unpublished in the browser as
+  bch-gareth, the gh CLI refused (F2, F3; coordlocal.md, THE REPO'S IDENTITY); the
+  dispatch token deleted (F4, B4 a); and README.md given a paused notice rendering the
+  operator's E4 b, its State rewritten - the hourly computation ran from 20 November to
+  14 December 2026 and the display was not put on show - and the talk linked at
+  t=4451s (B7 a, F1 a), by the lc's dadbac tarball jevons_jevO050_readme.tar.gz
+  (sha256 baf5e252...9036), README.md then at sha256 43e8385e...f899 (sha256sum -c,
+  F5). The display was set aside by the operator (Headline state, THE DISPLAY), and
+  chain-data tasks retired to cdpd (B8 b). After the unpublish xju.cash did not
+  resolve, not investigated (Parked, THE RESUME). The operator's close: "That was a
+  straightforward and swift O round as requested." Parked items closed: THE PRIVATE
+  SUPPLEMENT, OWED, folded into the supplement by this fold (B6 a); THE TALK LINK,
+  built, its recording line kept (THE TALK'S OWN RECORDING); and from FOUND AT
+  porth's poS240 the stale origin/chain-data ref, retired under B8 b (C4), and the
+  external-drive note, the drive's data being cdpd's. Measurements. THE SORT,
+  counted from the transcript: 19 items taken, none overruled; 14 asked questions
+  with a lean, the operator departing from 3 (A1, B8, E4). Seven operator messages
+  from opener to dossier request; one round lost to the gh 403, one spent on the site
+  check. The prediction instrument fired twice, at F6 and G1, the second mismatch
+  disclosing the failure to resolve. Context proportions not measured. Parked and
+  History at this fold's opening (awk over "## " sections, context.md at sha256
+  70b707de...aa5d): 370 of 848 lines, Parked 143, History 227, 43.6 percent.
